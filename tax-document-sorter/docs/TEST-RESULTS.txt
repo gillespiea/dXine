@@ -1,0 +1,25 @@
+test_attachment (test_sorter.SorterTests.test_attachment) ... ok
+test_dates (test_sorter.SorterTests.test_dates) ... ok
+test_email_date_not_used (test_sorter.SorterTests.test_email_date_not_used) ... ok
+test_end_to_end (test_sorter.SorterTests.test_end_to_end) ... invalid pdf header: b'not p'
+EOF marker not found
+EOF marker not found
+invalid pdf header: b'not p'
+EOF marker not found
+EOF marker not found
+ok
+test_move (test_sorter.SorterTests.test_move) ... ok
+test_msg_adapter (test_sorter.SorterTests.test_msg_adapter) ... ok
+test_nested_rejected (test_sorter.SorterTests.test_nested_rejected) ... ok
+test_no_false_match (test_sorter.SorterTests.test_no_false_match) ... ok
+test_payment (test_sorter.SorterTests.test_payment) ... ok
+test_region_conflict (test_sorter.SorterTests.test_region_conflict) ... ok
+test_sample (test_sorter.SorterTests.test_sample) ... ok
+test_sender_and_html (test_sorter.SorterTests.test_sender_and_html) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.224s
+
+OK
+
+Environment: Python 3.12; pypdf installed. MSG adapter mocked. Windows BAT not executed.
